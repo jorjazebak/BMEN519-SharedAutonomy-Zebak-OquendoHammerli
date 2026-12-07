@@ -1,0 +1,9 @@
+user,condition,err 0,err 0.4
+reliable user,L0 User-only,-0.84,-1.83
+reliable user,Adaptive v1,-0.86,-1.61
+reliable user,Adaptive v2,0.1,-0.17
+reliable user,L1 Advised,0.35,0.22
+weaker user,L0 User-only,-0.84,-1.83
+weaker user,Adaptive v1,-0.86,-1.61
+weaker user,Adaptive v2,-0.13,-0.6
+weaker user,L1 Advised,0.14,-0.07

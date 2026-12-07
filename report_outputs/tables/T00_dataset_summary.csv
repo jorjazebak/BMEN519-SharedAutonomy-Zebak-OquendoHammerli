@@ -1,0 +1,12 @@
+item,value
+Dataset,NinaPro DB3
+Subjects,11
+Subject_list,"S1, S2, S3, S4, S5, S6, S7, S8, S9, S10, S11"
+Grasps,"[(2, 1), (2, 2), (2, 5), (2, 7), (2, 10), (2, 13), (2, 15), (2, 17)]"
+Train_reps,"[1, 3, 4, 6]"
+Test_reps,"[2, 5]"
+Window_ms,200.0
+Step_ms,50.0
+Trials_per_subject_per_error,50
+Mean_acc_active,0.4224796934201563
+Mean_ECE,0.2455989284335416

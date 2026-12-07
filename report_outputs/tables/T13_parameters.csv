@@ -1,0 +1,25 @@
+parameter,description,value,weaker_user_run,basis
+FS,EMG sampling rate (Hz),2000,,DB3 recording protocol
+N_CH,sEMG channels,12,,DB3 recording protocol
+TRAIN_REPS,repetitions used to train the decoders,"[1, 3, 4, 6]",,"our split (by repetition, within subject)"
+TEST_REPS,repetitions held out for testing,"[2, 5]",,"our split (by repetition, within subject)"
+WIN,window length (samples; 2 kHz -> 200 ms),400,,signal-processing choice (cite)
+STEP_MS,window step (ms),50.0,,signal-processing choice (cite)
+BP_LOW,band-pass low cutoff (Hz),20,,signal-processing choice (cite)
+BP_HIGH,band-pass high cutoff (Hz),500,,signal-processing choice (cite)
+NOTCH_HZ,mains notch (Hz),50,,signal-processing choice (cite)
+N_TRIALS,simulated trials per subject per error level,50,,simulation setting
+ERROR_LEVELS,injected decoder-error levels,"[0.0, 0.1, 0.2, 0.3, 0.4, 0.5]",,simulation setting (the swept variable)
+PENALTY,weight on harm in Uteam (primary metric),2.5,,assumption; varied 1 / 2.5 / 5 (T08)
+CTX_RELIABILITY,object-cue reliability in the main results,0.7,,assumption; swept 0.2-1.0 (F8)
+P_BIAS,simulated user: probability of approving a wrong recommendation,0.1,0.5,"assumption; weaker-user run (T11, T14)"
+P_OVERRIDE,simulated user: probability of overriding a wrong automatic action,0.8,0.4,"assumption; weaker-user run (T11, T14)"
+P_MISS,simulated user: probability of missing a prompt,0.05,,assumption; not varied
+ACTUATION_DELAY_MS,actuation delay (ms),100,,assumption; not varied
+APPROVAL_DELAY,approval delay (windows),3,,assumption; not varied
+CONSEC,consecutive updates required before a level change,3,,framework rule (Table IV)
+FLOOR,confidence floors for levels 1/2/3,"{""1"": 0.55, ""2"": 0.7, ""3"": 0.85}",,framework rule (Table IV)
+R4_MAX_MS,maximum override latency (ms),200,,framework rule R4
+L0_FORCE_GUARD,force-safety clamp also applied to L0 and static blend,true,,main run = on; Results_A2_V2 = off
+INCLUDE_V2,Adaptive v2 included,true,,run setting
+SEED,random seed,42,,reproducibility

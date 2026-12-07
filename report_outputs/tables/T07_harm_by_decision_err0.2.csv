@@ -1,0 +1,10 @@
+condition,D1 initiation,D2 grasp,D3 force,D4 release,total P(harm)
+Oracle,0.0,0.0,0.0,0.0,0.0
+L0 User-only,0.273,0.256,0.0,0.138,0.667
+L1 Advised,0.0,0.031,0.0,0.004,0.035
+L2 Shared,0.425,0.145,0.0,0.047,0.618
+L3 Automation-directed,0.125,0.095,0.0,0.04,0.26
+Adaptive v1 (Table IV),0.302,0.253,0.0,0.044,0.598
+Adaptive v2 (ask when unsure),0.015,0.055,0.0,0.104,0.173
+Static 50/50 blend,0.593,0.113,0.0,0.102,0.807
+Autonomy-only,0.0,0.287,0.0,0.0,0.287

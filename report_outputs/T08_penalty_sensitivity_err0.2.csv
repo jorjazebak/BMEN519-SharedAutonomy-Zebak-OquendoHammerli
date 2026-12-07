@@ -1,0 +1,10 @@
+index,1.0,2.5,5.0
+Oracle,1.0,1.0,1.0
+L0 User-only,-0.46,-1.46,-3.13
+L1 Advised,0.35,0.29,0.21
+L2 Shared,-0.38,-1.31,-2.85
+L3 Automation-directed,0.13,-0.26,-0.91
+Adaptive v1 (Table IV),-0.34,-1.24,-2.73
+Adaptive v2 (ask when unsure),0.25,-0.01,-0.44
+Static 50/50 blend,-0.66,-1.87,-3.89
+Autonomy-only,0.43,-0.01,-0.72

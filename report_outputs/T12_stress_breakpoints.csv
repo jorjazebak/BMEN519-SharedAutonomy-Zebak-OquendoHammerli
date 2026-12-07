@@ -1,0 +1,18 @@
+test,condition,result
+decoder error,L0 User-only,below doing nothing from error 0
+decoder error,L1 Advised,never below doing nothing
+decoder error,L2 Shared,below doing nothing from error 0
+decoder error,L3 Automation-directed,below doing nothing from error 0.1
+decoder error,Adaptive v1,below doing nothing from error 0
+decoder error,Adaptive v2,below doing nothing from error 0.2
+decoder error,Static 50/50,below doing nothing from error 0
+decoder error,Autonomy-only,below doing nothing from error 0
+cue reliability (reliable user),Autonomy-only,rises above doing nothing at ~0.70
+cue reliability (reliable user),Autonomy-only,overtakes L1 at ~0.81
+cue reliability (reliable user),L1 Advised,above doing nothing at every reliability
+cue reliability (reliable user),Adaptive v2,highest utility across the sweep +0.05
+cue reliability (weaker user),Autonomy-only,rises above doing nothing at ~0.70
+cue reliability (weaker user),Autonomy-only,overtakes L1 at ~0.72
+cue reliability (weaker user),L1 Advised,rises above doing nothing at ~0.59
+cue reliability (weaker user),Adaptive v2,highest utility across the sweep -0.07
+Adaptive v1 timing (error 0.2),Adaptive v1,median grasp commit 150 ms after onset; median first authority rise 400 ms (in 50% of trials)

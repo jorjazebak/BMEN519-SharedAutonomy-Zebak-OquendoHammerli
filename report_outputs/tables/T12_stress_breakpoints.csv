@@ -1,0 +1,18 @@
+test,condition,result
+decoder error,L0 User-only,CI entirely below 0 from error 0; mean -0.84 at error 0 to -1.90 at error 0.5
+decoder error,L1 Advised,CI entirely above 0 at every error level; mean +0.35 at error 0 to +0.16 at error 0.5
+decoder error,L2 Shared,CI entirely below 0 from error 0; mean -0.75 at error 0 to -2.10 at error 0.5
+decoder error,L3 Automation-directed,CI entirely below 0 from error 0.3; mean +0.02 at error 0 to -0.58 at error 0.5
+decoder error,Adaptive v1,CI entirely below 0 from error 0; mean -0.86 at error 0 to -1.79 at error 0.5
+decoder error,Adaptive v2,CI includes 0 (not distinguishable from doing nothing) at some error levels; mean +0.10 at error 0 to -0.22 at error 0.5
+decoder error,Static 50/50,CI entirely below 0 from error 0; mean -0.90 at error 0 to -2.45 at error 0.5
+decoder error,Autonomy-only,CI includes 0 (not distinguishable from doing nothing) at some error levels; mean -0.01 at error 0 to -0.01 at error 0.5
+cue reliability (reliable user),Autonomy-only,rises above doing nothing at ~0.70
+cue reliability (reliable user),Autonomy-only,overtakes L1 at ~0.81
+cue reliability (reliable user),L1 Advised,above doing nothing at every reliability; mean +0.12 to +0.40
+cue reliability (reliable user),Adaptive v2,mean -0.15 to +0.05 across the sweep
+cue reliability (weaker user),Autonomy-only,rises above doing nothing at ~0.70
+cue reliability (weaker user),Autonomy-only,overtakes L1 at ~0.72
+cue reliability (weaker user),L1 Advised,rises above doing nothing at ~0.59; mean -0.37 to +0.32
+cue reliability (weaker user),Adaptive v2,mean -0.65 to -0.07 across the sweep
+Adaptive v1 timing (error 0.2),Adaptive v1,median grasp commit 150 ms after onset; median first authority rise 400 ms (in 50% of trials)

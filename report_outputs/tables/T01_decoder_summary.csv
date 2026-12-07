@@ -1,0 +1,7 @@
+metric,mean,std,min,max
+acc_grasp_given_active,0.594,0.166,0.217,0.811
+ECE_grasp_given_active,0.111,0.052,0.028,0.202
+activation_hit_active,0.725,0.103,0.53,0.897
+false_activation_rest,0.207,0.168,0.064,0.481
+acc_active,0.422,0.187,0.019,0.679
+ECE_active,0.246,0.093,0.141,0.476
