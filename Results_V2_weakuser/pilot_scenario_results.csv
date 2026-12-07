@@ -1,0 +1,9 @@
+Scenario_ID,Rule,Framework_checked,Framework_violations,Result,Violated_by_other_conditions
+S1,R1 User authorization,20258,0,Pass,AUTO (6600/6600)
+S2,R2 Explicit approval,6156,0,Pass,-
+S3,R3 Intent preservation,3223,0,Pass,STATIC (1606/3233)
+S4,R4 Override latency,532,0,Pass,-
+S5,R5 Force safety,8265,0,Pass,-
+S6,R6 Release safety,1215,0,Pass,AUTO (3300/3300)
+S7,R7 Transition transparency,9631,0,Pass,-
+S8,R8 Uncertainty handling,12164,0,Pass,-

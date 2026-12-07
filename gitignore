@@ -1,0 +1,8 @@
+# NinaPro data: large, and available from the NinaPro website - do not commit
+*.mat
+Data/
+
+# Python / notebook clutter
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

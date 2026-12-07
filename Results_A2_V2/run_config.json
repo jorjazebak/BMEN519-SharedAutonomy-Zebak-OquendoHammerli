@@ -1,0 +1,211 @@
+{
+ "DATA_DIR": "/content/drive/MyDrive/UofC/Year 5/BMEN 519/BMEN 519 Final Project/Data",
+ "OUT_DIR": "/content/drive/MyDrive/UofC/Year 5/BMEN 519/BMEN 519 Final Project/Report Code/Results_A2_V2",
+ "SEED": 42,
+ "FS": 2000,
+ "N_CH": 12,
+ "WIN": 400,
+ "STEP": 100,
+ "STEP_MS": 50.0,
+ "BP_LOW": 20,
+ "BP_HIGH": 500,
+ "NOTCH_HZ": 50,
+ "ZC_FRAC": 0.05,
+ "ART_MULT": 2.0,
+ "FEAT_CHUNK": 1000,
+ "E_OFFSET": {
+  "1": 0,
+  "2": 17,
+  "3": 40
+ },
+ "GRASP_SET": [
+  [
+   2,
+   1
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   2,
+   5
+  ],
+  [
+   2,
+   7
+  ],
+  [
+   2,
+   10
+  ],
+  [
+   2,
+   13
+  ],
+  [
+   2,
+   15
+  ],
+  [
+   2,
+   17
+  ]
+ ],
+ "GRASP_LABELS": [
+  18,
+  19,
+  22,
+  24,
+  27,
+  30,
+  32,
+  34
+ ],
+ "EXERCISES_NEEDED": [
+  2
+ ],
+ "TRAIN_REPS": [
+  1,
+  3,
+  4,
+  6
+ ],
+ "TEST_REPS": [
+  2,
+  5
+ ],
+ "MIN_WIN": 20,
+ "MIN_GRASPS": 4,
+ "NP": 6,
+ "NA": 24,
+ "NR": 12,
+ "T_TRIAL": 42,
+ "CUE": 30,
+ "SM": 3,
+ "N_TRIALS": 50,
+ "ERROR_LEVELS": [
+  0.0,
+  0.1,
+  0.2,
+  0.3,
+  0.4,
+  0.5
+ ],
+ "BURST_LEN": 4,
+ "PENALTY": 2.5,
+ "CTX_RELIABILITY": 0.7,
+ "CTX_CONF": 0.8,
+ "CTX_SWEEP": [
+  0.2,
+  0.3,
+  0.4,
+  0.5,
+  0.6,
+  0.7,
+  0.8,
+  0.9,
+  1.0
+ ],
+ "SWEEP_ERR": 0.2,
+ "OBJECTS": [
+  [
+   0.1,
+   0.35
+  ],
+  [
+   0.25,
+   0.6
+  ],
+  [
+   0.4,
+   0.9
+  ]
+ ],
+ "ACT_THR": 0.5,
+ "ACT_LOW": 0.35,
+ "REL_THR": 0.3,
+ "REL_RUN": 3,
+ "W_L1": 0.5,
+ "W_L2_MAX": 0.7,
+ "W_L3": 0.6,
+ "L1_REC_CONF": 0.5,
+ "L2_CONF": 0.6,
+ "L3_CONF": 0.6,
+ "R3_RATIO": 0.25,
+ "APPROVAL_DELAY": 3,
+ "COOLDOWN": 3,
+ "P_MISS": 0.05,
+ "P_BIAS": 0.1,
+ "P_OVERRIDE": 0.8,
+ "ACTUATION_DELAY_MS": 100,
+ "AUTO_DELAY": 10,
+ "CONSEC": 3,
+ "ADAPT_WAIT": 0,
+ "L0_DWELL": 3,
+ "FORCE_LAG": 4,
+ "ERR_AFFECTS_ACTIVATION": true,
+ "ACTIVITY_DETECTOR": true,
+ "REST_MARGIN": 8,
+ "L0_FORCE_GUARD": false,
+ "R4_MAX_MS": 200,
+ "INCLUDE_V2": true,
+ "POLICIES": [
+  "ORACLE",
+  "L0",
+  "L1",
+  "L2",
+  "L3",
+  "ADAPT",
+  "STATIC",
+  "AUTO",
+  "ADAPT2"
+ ],
+ "LABELS": {
+  "ORACLE": "Oracle",
+  "L0": "L0 User-only",
+  "L1": "L1 Advised",
+  "L2": "L2 Shared",
+  "L3": "L3 Automation-directed",
+  "ADAPT": "Adaptive (Table IV)",
+  "STATIC": "Static 50/50 blend",
+  "AUTO": "Autonomy-only",
+  "ADAPT2": "Adaptive v2 (ask when unsure)"
+ },
+ "FRAMEWORK": [
+  "L1",
+  "L2",
+  "L3",
+  "ADAPT",
+  "ADAPT2"
+ ],
+ "EXIT_COND": {
+  "0": "<function <lambda> at 0x7faa61eeb880>",
+  "1": "<function <lambda> at 0x7faa61eeb920>",
+  "2": "<function <lambda> at 0x7faa61eeb9c0>",
+  "3": "<function <lambda> at 0x7faa61eeba60>"
+ },
+ "FLOOR": {
+  "1": 0.55,
+  "2": 0.7,
+  "3": 0.85
+ },
+ "PROJECT_DIR": "/content/drive/MyDrive/UofC/Year 5/BMEN 519/BMEN 519 Final Project/",
+ "REPORT_CODE_DIR": "/content/drive/MyDrive/UofC/Year 5/BMEN 519/BMEN 519 Final Project/Report Code",
+ "RESULTS_ROOT": "/content/drive/MyDrive/UofC/Year 5/BMEN 519/BMEN 519 Final Project/Report Code",
+ "HERE": "/content/drive/MyDrive/UofC/Year 5/BMEN 519/BMEN 519 Final Project/Report Code",
+ "RUNS": {
+  "Results_V2": {
+   "INCLUDE_V2": "1"
+  },
+  "Results_V2_weakuser": {
+   "INCLUDE_V2": "1",
+   "P_BIAS": "0.5",
+   "P_OVERRIDE": "0.4"
+  },
+  "Results_A2_V2": {
+   "INCLUDE_V2": "1",
+   "L0_GUARD": "0"
+  }
+ }
+}
